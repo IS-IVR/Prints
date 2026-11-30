@@ -1,0 +1,9 @@
+{
+  "name": "otzaria-booklet-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Otzaria plugin for A5 booklet layout and A4 duplex printing with PDF/DOCX import",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
