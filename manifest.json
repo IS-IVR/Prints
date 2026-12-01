@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "com.aa-systems.otzaria-booklet",
   "name": "חוברת",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "המרת PDF מוכן לפורמט חוברת A5 על A4 - ללא שינוי בעיצוב המקורי.",
   "author": "אברך כולל",
   "homepage": "https://github.com/aa-systems/otzaria-booklet-plugin",
@@ -10,7 +10,9 @@
   "icon": "icon/icon.png",
   "minAppVersion": "0.9.97",
   "sdkVersion": "1.x",
-  "permissions": ["fs.user_files.read"],
+  "permissions": [
+    "fs.user_files.read"
+  ],
   "network": {
     "enabled": false,
     "allowlist": []
